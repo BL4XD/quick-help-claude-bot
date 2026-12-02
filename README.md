@@ -1,0 +1,2 @@
+# quick-help-claude-bot
+.
